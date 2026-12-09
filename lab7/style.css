@@ -8,32 +8,18 @@ body {
     font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
     background-color: #ffffff;
     color: #333333;
-    line-height: 1.42;
+    line-height: 1.4;
 }
 
 @keyframes fadeIn {
     from {
         opacity: 0;
-        transform: translateY(14px);
+        transform: translateY(12px);
     }
     to {
         opacity: 1;
         transform: translateY(0);
     }
-}
-
-#featured_container {
-    background-color: #C2C2C2;
-    padding: 25px 0 30px;
-}
-
-#featured_container::before {
-    display: block;
-    width: 100%;
-    content: "";
-    height: 2px;
-    background-image: linear-gradient(to right, #979797 0%, #C2C2C2 50%, #979797 100%);
-    margin-bottom: 20px;
 }
 
 .container {
@@ -42,117 +28,211 @@ body {
     padding: 0 15px;
 }
 
-.featured-grid {
+#featured_container {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.top-bar {
+    height: 6px;
+    background-color: #3b402d;
+}
+
+.header-top-row {
     display: flex;
-    flex-wrap: wrap;
     justify-content: space-between;
+    align-items: center;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.brand-block {
+    display: flex;
+    align-items: center;
     gap: 24px;
 }
 
-.featured-item {
-    width: calc(50% - 12px);
-    position: relative;
-    overflow: hidden;
-    background-color: #222222;
-    animation: fadeIn 0.5s ease forwards;
+.logo-box {
+    width: 130px;
+    height: 130px;
+    background-color: #2b2f83;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    transition: background-color 0.25s ease;
 }
 
-.featured-item a {
+.logo-box:hover {
+    background-color: #21256b;
+}
+
+.logo-box img {
+    max-width: 100%;
+    max-height: 100%;
     display: block;
-    position: relative;
+}
+
+.university-title {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+.university-title span {
+    background-color: #2b2f83;
+    color: #ffffff;
+    font-size: 1.35rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    padding: 3px 10px;
+    display: inline-block;
+}
+
+.header-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+    height: 110px;
+}
+
+.lang-switch {
+    background-color: #f4f4f4;
+    padding: 5px 10px;
+    display: flex;
+    gap: 8px;
+    font-size: 0.95rem;
+}
+
+.lang-switch a {
     text-decoration: none;
-    color: #ffffff;
+    color: #0073b7;
+    transition: color 0.2s ease;
 }
 
-.featured-item img {
-    width: 100%;
-    height: 280px;
-    object-fit: cover;
+.lang-switch a.active {
+    color: #333333;
+    font-weight: 600;
+}
+
+.lang-switch a:hover {
+    color: #004c7a;
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+}
+
+.search-form input {
+    width: 265px;
+    height: 36px;
+    border: 1px solid #cccccc;
+    border-right: none;
+    padding: 0 12px;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.search-form input:focus {
+    border-color: #2b2f83;
+}
+
+.search-form button {
+    width: 38px;
+    height: 36px;
+    background-color: #2e7bb4;
+    border: 1px solid #2e7bb4;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color 0.25s ease;
+}
+
+.search-form button:hover {
+    background-color: #225f8d;
+}
+
+.main-nav {
+    border-top: 1px solid #eaeaea;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-menu li.gray-bg {
+    background-color: #e6e6e6;
+}
+
+.nav-menu li a {
     display: block;
-    transition: transform 0.4s ease;
+    padding: 15px 18px;
+    text-decoration: none;
+    color: #333333;
+    font-size: 1rem;
+    transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-.featured-item:hover img {
-    transform: scale(1.05);
-}
-
-.shadow_featured {
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    height: 65%;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0) 100%);
-    pointer-events: none;
-}
-
-.featured-item h2 {
-    position: absolute;
-    bottom: 18px;
-    left: 20px;
-    right: 20px;
-    font-size: 1.15rem;
-    font-weight: 500;
-    line-height: 1.35;
+.nav-menu li a:hover {
+    background-color: #2b2f83;
     color: #ffffff;
-    z-index: 2;
-    transition: color 0.25s ease;
-}
-
-.featured-item:hover h2 {
-    color: #dbeafe;
 }
 
 .main-container {
     max-width: 1170px;
-    margin: 40px auto 60px;
+    margin: 28px auto 60px;
     padding: 0 15px;
 }
 
 .section-title {
     text-align: center;
-    margin-bottom: 32px;
+    margin-bottom: 26px;
     font-size: 1.65rem;
     font-weight: 400;
 }
 
 .section-title a {
-    color: #0077b6;
+    color: #0073b7;
     text-decoration: underline;
     text-underline-offset: 6px;
     transition: color 0.25s ease;
 }
 
 .section-title a:hover {
-    color: #023e8a;
+    color: #004975;
 }
 
 .news-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 24px;
+    align-items: start;
 }
 
 .news-card {
-    background-color: #f4f5f7;
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-    animation: fadeIn 0.6s ease forwards;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #f3f3f3;
+    animation: fadeIn 0.5s ease forwards;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .news-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
 }
 
 .card-img {
     position: relative;
     width: 100%;
-    height: 175px;
+    height: 170px;
     overflow: hidden;
-    background-color: #dde1e7;
+    background-color: #e2e2e2;
 }
 
 .card-img img {
@@ -160,89 +240,112 @@ body {
     height: 100%;
     object-fit: cover;
     display: block;
-    transition: transform 0.4s ease;
+    transition: transform 0.35s ease;
 }
 
 .news-card:hover .card-img img {
-    transform: scale(1.06);
+    transform: scale(1.05);
 }
 
 .news-date {
     position: absolute;
     bottom: 0;
-    left: 14px;
-    right: 14px;
-    background-color: rgba(85, 88, 94, 0.9);
+    left: 16px;
+    right: 16px;
+    background-color: rgba(82, 82, 82, 0.88);
     color: #ffffff;
     font-size: 0.72rem;
-    font-weight: 600;
+    font-weight: 500;
     padding: 4px 10px;
 }
 
 .card-body {
-    padding: 16px 14px 20px;
-    flex-grow: 1;
+    padding: 14px 16px 20px;
 }
 
 .news-title {
-    font-size: 0.96rem;
+    font-size: 0.95rem;
     font-weight: 600;
     line-height: 1.38;
 }
 
 .news-title a {
-    color: #0077b6;
+    color: #0073b7;
     text-decoration: none;
     transition: color 0.2s ease;
 }
 
 .news-title a:hover {
-    color: #023e8a;
+    color: #004975;
     text-decoration: underline;
 }
 
 @media (min-width: 768px) and (max-width: 1023px) {
+    .header-top-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding-bottom: 15px;
+    }
+
+    .header-controls {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        height: auto;
+    }
+
     .news-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 20px;
     }
-
-    .featured-item img {
-        height: 230px;
-    }
-
-    .featured-item h2 {
-        font-size: 1rem;
-    }
 }
 
 @media (max-width: 767px) {
-    .featured-grid {
+    .header-top-row {
         flex-direction: column;
-        gap: 16px;
+        align-items: flex-start;
+        gap: 12px;
+        padding-bottom: 15px;
     }
 
-    .featured-item {
+    .brand-block {
+        gap: 12px;
+    }
+
+    .logo-box {
+        width: 85px;
+        height: 85px;
+    }
+
+    .university-title span {
+        font-size: 0.9rem;
+    }
+
+    .header-controls {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        height: auto;
+        gap: 10px;
+    }
+
+    .search-form input {
         width: 100%;
     }
 
-    .featured-item img {
-        height: 210px;
+    .nav-menu {
+        flex-direction: column;
+        align-items: stretch;
     }
 
-    .featured-item h2 {
-        font-size: 0.98rem;
-        left: 14px;
-        right: 14px;
-        bottom: 14px;
+    .nav-menu li a {
+        padding: 11px 15px;
     }
 
     .news-grid {
         grid-template-columns: 1fr;
         gap: 18px;
-    }
-
-    .card-img {
-        height: 200px;
     }
 }
