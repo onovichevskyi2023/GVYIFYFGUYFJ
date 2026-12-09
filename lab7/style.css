@@ -38,28 +38,31 @@ body {
     background-color: #3b402d;
 }
 
+.header-main {
+    padding: 12px 0;
+}
+
 .header-top-row {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-top: 0;
-    padding-bottom: 0;
+    gap: 20px;
 }
 
 .brand-block {
     display: flex;
     align-items: center;
-    gap: 24px;
+    gap: 22px;
 }
 
 .logo-box {
-    width: 130px;
-    height: 130px;
+    width: 118px;
+    height: 118px;
     background-color: #2b2f83;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 12px;
+    flex-shrink: 0;
     transition: background-color 0.25s ease;
 }
 
@@ -67,26 +70,20 @@ body {
     background-color: #21256b;
 }
 
-.logo-box img {
-    max-width: 100%;
-    max-height: 100%;
-    display: block;
-}
-
 .university-title {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 4px;
+    gap: 5px;
 }
 
 .university-title span {
     background-color: #2b2f83;
     color: #ffffff;
-    font-size: 1.35rem;
+    font-size: 1.3rem;
     font-weight: 400;
     letter-spacing: 1px;
-    padding: 3px 10px;
+    padding: 4px 10px;
     display: inline-block;
 }
 
@@ -95,7 +92,7 @@ body {
     flex-direction: column;
     align-items: flex-end;
     justify-content: space-between;
-    height: 110px;
+    height: 105px;
 }
 
 .lang-switch {
@@ -127,7 +124,7 @@ body {
 }
 
 .search-form input {
-    width: 265px;
+    width: 260px;
     height: 36px;
     border: 1px solid #cccccc;
     border-right: none;
@@ -285,7 +282,6 @@ body {
         flex-direction: column;
         align-items: flex-start;
         gap: 15px;
-        padding-bottom: 15px;
     }
 
     .header-controls {
@@ -307,7 +303,6 @@ body {
         flex-direction: column;
         align-items: flex-start;
         gap: 12px;
-        padding-bottom: 15px;
     }
 
     .brand-block {
