@@ -1,0 +1,240 @@
+$primary-color: #003366;
+$secondary-color: #f39c12;
+$text-color: #333333;
+$bg-light: #f4f6f9;
+$white: #ffffff;
+
+$font-size-base: 16px;
+$font-size-small: 14px;
+$font-size-medium: 20px;
+$font-size-large: 28px;
+$font-size-xl: 36px;
+
+$breakpoints: (
+    mobile: 576px,
+    tablet: 768px,
+    desktop: 1024px
+);
+
+@mixin respond-to($breakpoint) {
+    @if map-has-key($breakpoints, $breakpoint) {
+        @media (min-width: map-get($breakpoints, $breakpoint)) {
+            @content;
+        }
+    }
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: $font-size-base;
+    color: $text-color;
+    background-color: $bg-light;
+    line-height: 1.5;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.section-title {
+    font-size: $font-size-medium;
+    color: $primary-color;
+    margin-bottom: 20px;
+    border-left: 4px solid $secondary-color;
+    padding-left: 10px;
+
+    @include respond-to(tablet) {
+        font-size: $font-size-large;
+    }
+}
+
+.btn {
+    display: inline-block;
+    background-color: $secondary-color;
+    color: $white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+
+    &:hover {
+        opacity: 0.9;
+    }
+}
+
+.header {
+    background-color: $primary-color;
+    color: $white;
+    padding: 15px 0;
+
+    &__top {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+
+        @include respond-to(tablet) {
+            flex-direction: row;
+            justify-content: space-between;
+        }
+    }
+
+    &__logo {
+        color: $white;
+        text-decoration: none;
+        font-size: $font-size-medium;
+        font-weight: bold;
+    }
+}
+
+.nav {
+    &__list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+
+        @include respond-to(mobile) {
+            flex-direction: row;
+            gap: 20px;
+        }
+    }
+
+    &__link {
+        color: $white;
+        text-decoration: none;
+        font-size: $font-size-base;
+
+        &:hover {
+            color: $secondary-color;
+        }
+    }
+}
+
+.hero {
+    background-color: #004080;
+    color: $white;
+    text-align: center;
+    padding: 40px 15px;
+
+    @include respond-to(desktop) {
+        padding: 70px 15px;
+    }
+
+    &__title {
+        font-size: $font-size-large;
+        margin-bottom: 15px;
+
+        @include respond-to(desktop) {
+            font-size: $font-size-xl;
+        }
+    }
+
+    &__subtitle {
+        font-size: $font-size-base;
+        margin-bottom: 25px;
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+.main {
+    padding: 30px 15px;
+}
+
+.news {
+    margin-bottom: 40px;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+
+        @include respond-to(tablet) {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        @include respond-to(desktop) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+}
+
+.card {
+    background-color: $white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    &__title {
+        font-size: $font-size-medium;
+        color: $primary-color;
+        margin-bottom: 10px;
+    }
+
+    &__text {
+        font-size: $font-size-small;
+        margin-bottom: 15px;
+    }
+
+    &__link {
+        color: $secondary-color;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: $font-size-small;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+
+.institutes {
+    &__grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+
+        @include respond-to(tablet) {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+}
+
+.institute-item {
+    background-color: $white;
+    padding: 15px 20px;
+    border-left: 3px solid $primary-color;
+    font-weight: bold;
+    font-size: $font-size-small;
+
+    @include respond-to(desktop) {
+        font-size: $font-size-base;
+    }
+}
+
+.footer {
+    background-color: $primary-color;
+    color: $white;
+    text-align: center;
+    padding: 20px 15px;
+    font-size: $font-size-small;
+
+    &__text {
+        margin-bottom: 5px;
+    }
+}
