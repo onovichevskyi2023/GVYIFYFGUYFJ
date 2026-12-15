@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Національний університет «Львівська політехніка»</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__top">
+                <a href="#" class="header__logo">НУ «Львівська політехніка»</a>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#news" class="nav__link">Новини</a></li>
+                        <li class="nav__item"><a href="#institutes" class="nav__link">Інститути</a></li>
+                        <li class="nav__item"><a href="#entrants" class="nav__link">Вступникам</a></li>
+                        <li class="nav__item"><a href="#contacts" class="nav__link">Контакти</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero__title">Освіта та наука європейського рівня</h1>
+            <p class="hero__subtitle">Один із найстаріших технічних закладів вищої освіти України та Східної Європи</p>
+            <a href="#entrants" class="btn">Дізнатися більше</a>
+        </div>
+    </section>
+
+    <main class="main container">
+        <section id="news" class="news">
+            <h2 class="section-title">Останні новини</h2>
+            <div class="news__grid">
+                <article class="card">
+                    <h3 class="card__title">День відкритих дверей у Політехніці</h3>
+                    <p class="card__text">Запрошуємо абітурієнтів та батьків ознайомитися з освітніми програмами та умовами вступу.</p>
+                    <a href="#" class="card__link">Читати далі</a>
+                </article>
+                <article class="card">
+                    <h3 class="card__title">Міжнародна наукова конференція</h3>
+                    <p class="card__text">Університет приймає провідних науковців для обговорення сучасних телекомунікаційних технологій.</p>
+                    <a href="#" class="card__link">Читати далі</a>
+                </article>
+                <article class="card">
+                    <h3 class="card__title">Оновлення лабораторної бази</h3>
+                    <p class="card__text">Відкрито нову навчальну лабораторію мережних технологій та інтернету речей.</p>
+                    <a href="#" class="card__link">Читати далі</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="institutes" class="institutes">
+            <h2 class="section-title">Навчально-наукові інститути</h2>
+            <div class="institutes__grid">
+                <div class="institute-item">Інститут телекомунікацій, радіоелектроніки та електронної техніки</div>
+                <div class="institute-item">Інститут комп'ютерних наук та інформаційних технологій</div>
+                <div class="institute-item">Інститут комп'ютерних технологій, автоматики та метрології</div>
+                <div class="institute-item">Інститут кібербезпеки та захисту інформації</div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacts" class="footer">
+        <div class="container">
+            <p class="footer__text">79013, Україна, м. Львів, вул. Степана Бандери, 12</p>
+            <p class="footer__copy">&copy; 2025 Національний університет «Львівська політехніка»</p>
+        </div>
+    </footer>
+</body>
+</html>
